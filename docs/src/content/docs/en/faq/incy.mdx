@@ -1,0 +1,67 @@
+---
+title: "INCY/Happ"
+description: "INCY/Happ backup app: adding the subscription, choosing a server, connecting."
+---
+
+import { Aside, Steps } from '@astrojs/starlight/components';
+
+<Aside type="caution" title="Backup app">
+  INCY/Happ is a backup app. The main app, which we recommend on every device, is
+  [Prizrak-Box](/en/faq/prizrak-box/). Install INCY/Happ only if Prizrak-Box does not work for you.
+</Aside>
+
+INCY/Happ is an app built on the Xray core. Download links are in the **Install**
+section of your account. Desktop versions are also available at [incy.cc](https://incy.cc/).
+
+<Aside type="note">
+  Every app with your subscription takes a slot in the
+  [device limit](/en/faq/subscription/#device-limit). If INCY/Happ sits next to Prizrak-Box on the
+  same device, that is already two devices.
+</Aside>
+
+![INCY main screen](../../../../assets/incy/home.png)
+
+## Add the subscription
+
+<Steps>
+
+1. In your account, press **Install** and choose your platform.
+
+2. Press **Add subscription** — the button opens the app by itself.
+
+3. If the button did not work, press **Copy link**, then press **Paste** on the app's main screen.
+
+</Steps>
+
+The subscription appears under **Current subscription** with its server list.
+
+## Update the subscription
+
+The update button on the subscription card (right of the server count). Automatic updates are set
+in **Settings** → **Subscriptions**.
+
+## Connect
+
+<Steps>
+
+1. Pick the mode at the top of the main screen: **TUN** (all device traffic) or **System Proxy**.
+
+2. On the **Servers** tab, choose a server. **Авто-выбор** (auto-select) picks one for you, the
+   speedometer button tests latency.
+
+3. Press the power button on the main screen.
+
+</Steps>
+
+![Server list](../../../../assets/incy/servers.png)
+
+## Common issues
+
+**“Xray Core critical error”, the core does not start.**
+Update the subscription.
+
+<Aside type="caution" title="Switch the app">
+  If errors in INCY/Happ keep coming back, switch to [Prizrak-Box](/en/faq/prizrak-box/).
+</Aside>
+
+**Everything else** — the general checklist in [Something is not working](/en/faq/troubleshooting/).

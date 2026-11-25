@@ -84,9 +84,11 @@ export default defineConfig({
 								label: 'Apps',
 								translations: { ru: 'Приложения' },
 								items: [
+									{ label: 'Prizrak-Box', slug: 'faq/prizrak-box' },
 									{ label: 'Koala Clash', slug: 'faq/koala-clash' },
 									{ label: 'FlClashX', slug: 'faq/flclashx' },
 									{ label: 'Rabbit Hole', slug: 'faq/rabbit-hole' },
+									{ label: 'INCY/Happ', slug: 'faq/incy' },
 									{ label: 'Routers', translations: { ru: 'Роутеры' }, slug: 'faq/routers' }
 								],
 							},
